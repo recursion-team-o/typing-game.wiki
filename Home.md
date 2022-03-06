@@ -1,1 +1,2 @@
-[git_github入門スライド](https://speakerdeck.com/tojimasan/githubru-men-suraido)
+- [git_github入門スライド](https://speakerdeck.com/tojimasan/githubru-men-suraido)
+- [pullからmergeまでの手順](https://github.com/recursion-team-o/typing-game/wiki/pull%E3%81%8B%E3%82%89merge%E3%81%BE%E3%81%A7%E3%81%AE%E6%89%8B%E9%A0%86)
