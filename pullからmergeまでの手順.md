@@ -123,4 +123,6 @@ git switch -c issue16_create_document
 12. PRがcloseされていることの確認
 <img width="1918" alt="スクリーンショット 2022-03-06 19 35 26" src="https://user-images.githubusercontent.com/46068674/156919868-fd1aa0e4-b081-4a67-a079-5fd817538743.png">
 
+---
+
 - 作業は以上です。お疲れ様でした
