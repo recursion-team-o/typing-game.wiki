@@ -23,10 +23,15 @@
 1. リモートリポジトリであるrecursion-team-o/typing-gameから修正を取得
 <img width="1918" alt="スクリーンショット 2022-03-06 19 30 21" src="https://user-images.githubusercontent.com/46068674/156919886-2a25708b-fefe-49de-8fdc-5c27aa02e28b.png">
 
+手順
+```
+git pull upstream develop
+```
 ---
 
 2. originに取得してきた修正を反映
 
+手順
 コマンド(作業ブランチによってはoriginとmasterがなくてもOK)
 ```
 git push [origin] [master]
@@ -36,6 +41,7 @@ git push [origin] [master]
 
 3. ブランチを切る
 
+手順
 - ブランチ名は自分がわかれば問題ありません。 好きにつけてください
 ```
 // issue番号が16でドキュメントの作成作業をする場合
@@ -48,12 +54,22 @@ git switch -c issue16_create_document
 - 現在行っているタスクでやるべきコード変更などを行う
 <img width="1918" alt="スクリーンショット 2022-03-06 19 30 56" src="https://user-images.githubusercontent.com/46068674/156919883-1e9ad81d-f739-4a27-80de-6cbba1332d8d.png">
 
+手順
+```
+コード変更などを行う
+```
 ---
 
 5. add & commit
 - 変更を適切に分けてcommitを行います
 - 1つのPRに1commitなどのような制限はありません
 <img width="1918" alt="スクリーンショット 2022-03-06 19 31 16" src="https://user-images.githubusercontent.com/46068674/156919878-e8a0b760-4d2f-4121-aeda-225f67b88d8e.png">
+
+手順
+```
+git add [必要に応じてオプションを指定する]
+git commit -m '#[issue番号] [コミットメッセージ]'
+```
 
 ---
 
@@ -64,6 +80,13 @@ git switch -c issue16_create_document
   - 可能な限りforce pushは避けましょう
   - 参考記事: [マンガでわかるGit 11話「強制プッシュするとどうなるの？プッシュできないときはどうすべき？」](https://next.rikunabi.com/journal/20180209_t12_iq/)
 <img width="1918" alt="スクリーンショット 2022-03-06 19 31 33" src="https://user-images.githubusercontent.com/46068674/156919876-847ca5fd-2b1e-40fa-88fa-9f388b201ec8.png">
+
+手順
+```
+git push origin [branch_name]
+or
+git push -u origin [branch_name]
+```
 
 ---
 
