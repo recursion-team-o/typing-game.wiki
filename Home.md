@@ -1,2 +1,3 @@
 - [git_github入門スライド](https://speakerdeck.com/tojimasan/githubru-men-suraido)
 - [pullからmergeまでの手順](https://github.com/recursion-team-o/typing-game/wiki/pull%E3%81%8B%E3%82%89merge%E3%81%BE%E3%81%A7%E3%81%AE%E6%89%8B%E9%A0%86)
+- [コーディング規約](https://github.com/recursion-team-o/typing-game/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E8%A6%8F%E7%B4%84)
